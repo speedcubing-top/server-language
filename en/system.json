@@ -28,7 +28,7 @@
   "general_saved_setting": "Â§asaved settings.",
   "general_selected": "Â§aSelected!",
   "general_start": "Â§aStart",
-  "general_unknown_cmd": "Â§8[Â§cSystemÂ§8] Â§cUnknown command. Try /help for a list of commands.",
+  "general_unknown_cmd": "Â§cUnknown command. Try /help for a list of commands.",
   "general_yes": "Â§aYes",
   "input_input_num": "Â§8[Â§cSystemÂ§8] Â§aPlease input a valid number (%p% ~ %p%)",
   "input_invalid_number": "Â§8[Â§cSystemÂ§8] Â§cInvalid number format.",
