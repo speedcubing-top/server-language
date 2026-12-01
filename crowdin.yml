@@ -1,5 +1,5 @@
 # Crowdin: en/<module>.json are the sources; translations go to <locale>/<module>.json.
-# Servers (LanguageSystem) load every json in /storage/lang/<locale>/ and merge them; ids: de=0, en=1, zh-tw=2, zh-cn=3.
+# Servers (LanguageSystem) load every json in /storage/lang/<locale>/ and merge them; ids: de=0, en=1, zh-tw=2, zh-cn=3, lol=4.
 # Placeholders: %p% (filled in order) and § colour codes must be kept as-is in translations.
 # Modules: system (shared/server), lobby, kbffa, clutch, fastbuilder, mlgrush, practice, reduce. Keys must be unique across modules.
 files:
@@ -10,3 +10,4 @@ files:
         de: de
         zh-TW: zh-tw
         zh-CN: zh-cn
+        lol: lol
