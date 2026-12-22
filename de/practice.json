@@ -1,4 +1,5 @@
 {
+  "practice_all_beds_destroyed": "§cAlle Betten wurden zerstört!",
   "practice_already_in_game": "§8[§bPractice§8] §cDu bist bereits in einem Spiel.",
   "practice_arena_not_found": "§8[§bPractice§8] §cArena §e%p% §cwurde für diesen Modus nicht gefunden.",
   "practice_battlerush_own_portal": "§8[§bPractice§8] §cDas ist dein eigenes Portal! Respawn...",
@@ -271,8 +272,10 @@
   "practice_spectate_not_playing": "§8[§bPractice§8] %p% §cist in keinem Match.",
   "practice_spectate_start": "§8[§bPractice§8] §aDu schaust jetzt %p% §azu. Mit §e/spec §abeendest du es.",
   "practice_stickfight_life_lost": "§8[§bPractice§8] §9%p% §7hat ein Leben verloren! §c%p% §7übrig.",
+  "practice_subtitle_no_respawn": "§fDu respawnst nicht mehr!",
   "practice_subtitle_respawn": "§eRespawn in §b%p%§e...",
   "practice_target_not_in_lobby": "§8[§bPractice§8] §cDieser Spieler ist nicht in der Lobby.",
+  "practice_title_bed_destroyed": "§cBETT ZERSTÖRT!",
   "practice_title_you_died": "§cDU BIST GESTORBEN!",
   "practice_usage": "§8[§bPractice§8] §cVerwendung: %p%"
 }

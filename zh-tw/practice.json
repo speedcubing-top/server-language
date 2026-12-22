@@ -1,4 +1,5 @@
 {
+  "practice_all_beds_destroyed": "§c所有的床都已被破壞！",
   "practice_already_in_game": "§8[§bPractice§8] §c你已經在遊戲中。",
   "practice_arena_not_found": "§8[§bPractice§8] §c此模式找不到場地 §e%p%§c。",
   "practice_battlerush_own_portal": "§8[§bPractice§8] §c這是你自己的傳送門！重生中...",
@@ -271,8 +272,10 @@
   "practice_spectate_not_playing": "§8[§bPractice§8] %p% §c不在對戰中。",
   "practice_spectate_start": "§8[§bPractice§8] §a你正在觀戰 %p%§a。輸入 §e/spec §a停止觀戰。",
   "practice_stickfight_life_lost": "§8[§bPractice§8] §9%p% §7失去了一條命！剩餘 §c%p%§7。",
+  "practice_subtitle_no_respawn": "§f你將不再重生！",
   "practice_subtitle_respawn": "§e將於 §b%p% §e秒後重生……",
   "practice_target_not_in_lobby": "§8[§bPractice§8] §c該玩家不在大廳。",
+  "practice_title_bed_destroyed": "§c床已被破壞！",
   "practice_title_you_died": "§c你死了！",
   "practice_usage": "§8[§bPractice§8] §c用法：%p%"
 }
