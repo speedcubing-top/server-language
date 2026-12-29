@@ -119,8 +119,6 @@
   "server_nick_book_rank": "讓我們來設定你的暱稱！\n首先，請選擇匿名時\n要顯示的§l階級§r§0。",
   "server_nick_book_rank_hover": "點擊此處以 %p%§r 顯示",
   "server_nick_book_skin": "太好了！匿名時\n你想使用哪個§l外觀§r§0？",
-  "server_nick_book_skin_normal": "我的原本外觀",
-  "server_nick_book_skin_normal_hover": "點擊此處使用你的原本外觀。",
   "server_nick_book_skin_random": "隨機外觀",
   "server_nick_book_skin_random_hover": "點擊此處使用隨機預設外觀。",
   "server_nick_book_skin_steve_alex": "Steve/Alex 外觀",

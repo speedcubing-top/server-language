@@ -119,8 +119,6 @@
   "server_nick_book_rank": "让我们来设置你的昵称！\n首先，请选择匿名时\n要显示的§l等级§r§0。",
   "server_nick_book_rank_hover": "点击此处以 %p%§r 显示",
   "server_nick_book_skin": "太好了！匿名时\n你想使用哪个§l皮肤§r§0？",
-  "server_nick_book_skin_normal": "我的原本皮肤",
-  "server_nick_book_skin_normal_hover": "点击此处使用你的原本皮肤。",
   "server_nick_book_skin_random": "随机皮肤",
   "server_nick_book_skin_random_hover": "点击此处使用随机预设皮肤。",
   "server_nick_book_skin_steve_alex": "Steve/Alex 皮肤",

@@ -119,8 +119,6 @@
   "server_nick_book_rank": "Let's get you set up\nwith your nickname!\nFirst, you'll need to\nchoose which §lRANK\n§r§0you would like to be\nshown as when nicked.",
   "server_nick_book_rank_hover": "Click here to be shown as %p%§r",
   "server_nick_book_skin": "Awesome! Now, which §lSKIN §r§0would you like to\nhave while nicked?",
-  "server_nick_book_skin_normal": "My normal skin",
-  "server_nick_book_skin_normal_hover": "Click here to use your normal skin.",
   "server_nick_book_skin_random": "Random skin",
   "server_nick_book_skin_random_hover": "Click here to use a random preset skin.",
   "server_nick_book_skin_steve_alex": "Steve/Alex skin",

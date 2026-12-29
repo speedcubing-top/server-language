@@ -119,8 +119,6 @@
   "server_nick_book_rank": "Lass uns deinen Nick\neinrichten!\nWähle zuerst, mit\nwelchem §lRANG§r§0 du\nangezeigt werden\nmöchtest.",
   "server_nick_book_rank_hover": "Klicke hier, um als %p%§r angezeigt zu werden",
   "server_nick_book_skin": "Super! Welchen §lSKIN§r§0\nmöchtest du im Nick\nhaben?",
-  "server_nick_book_skin_normal": "Mein normaler Skin",
-  "server_nick_book_skin_normal_hover": "Klicke hier, um deinen normalen Skin zu verwenden.",
   "server_nick_book_skin_random": "Zufälliger Skin",
   "server_nick_book_skin_random_hover": "Klicke hier, um einen zufälligen Skin zu verwenden.",
   "server_nick_book_skin_steve_alex": "Steve/Alex-Skin",
